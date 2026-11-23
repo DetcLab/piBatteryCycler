@@ -61,7 +61,7 @@
     "ssh_key": ""
   },
   "meta": {
-    "filename": "carga-electronica.kicad_prl",
+    "filename": "pi_battery_cycler.kicad_prl",
     "version": 5
   },
   "net_inspector_panel": {
