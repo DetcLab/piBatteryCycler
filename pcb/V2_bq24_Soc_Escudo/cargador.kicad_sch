@@ -2302,7 +2302,7 @@
 			(uuid "507fa606-7904-4a8f-a8de-a64536a83a41")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "#PWR033")
 					(unit 1)
@@ -2426,7 +2426,7 @@
 			(uuid "606dd071-b7b0-4536-bef3-ccea3f1c6fcb")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "C9")
 					(unit 1)
@@ -2504,7 +2504,7 @@
 			(uuid "f5571ce4-e7a1-47eb-b8fa-8fadb0c3703c")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "#PWR039")
 					(unit 1)
@@ -2629,7 +2629,7 @@
 			(uuid "06bf85f4-c477-4eae-b1c4-2e1f3b652b7e")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "C7")
 					(unit 1)
@@ -2753,7 +2753,7 @@
 			(uuid "6b5227f3-2699-4510-981b-9da70bf797bf")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "F2")
 					(unit 1)
@@ -2878,7 +2878,7 @@
 			(uuid "4037862a-4ccc-4410-bd1a-1ec0e503c27e")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "C12")
 					(unit 1)
@@ -3003,7 +3003,7 @@
 			(uuid "38afe3d5-9350-4aea-808e-acc4ccf5ed44")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "R28")
 					(unit 1)
@@ -3161,7 +3161,7 @@
 			(uuid "80aecf0d-c412-4d53-9090-15db766dedd3")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "U4")
 					(unit 1)
@@ -3240,7 +3240,7 @@
 			(uuid "a6dd8c28-bc61-4d0c-a05f-72d9656d8333")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "#PWR035")
 					(unit 1)
@@ -3365,7 +3365,7 @@
 			(uuid "3e5dd442-607d-4ae8-ba24-711755e1ad4e")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "C11")
 					(unit 1)
@@ -3444,7 +3444,7 @@
 			(uuid "729b2e82-049a-472f-a861-20ce1a8d18dd")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "#PWR038")
 					(unit 1)
@@ -3522,7 +3522,7 @@
 			(uuid "206b27d1-e6c4-4cf0-9644-9e26df22cc5b")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "#PWR037")
 					(unit 1)
@@ -3601,7 +3601,7 @@
 			(uuid "21e08615-c30a-4bb6-abec-53941430f7e5")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "#PWR036")
 					(unit 1)
@@ -3679,7 +3679,7 @@
 			(uuid "d9adc876-1f55-4f07-9dfb-14fb997bed83")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "#PWR042")
 					(unit 1)
@@ -3757,7 +3757,7 @@
 			(uuid "d9b10537-c309-4030-8f14-646e94f0446e")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "#PWR041")
 					(unit 1)
@@ -3882,7 +3882,7 @@
 			(uuid "858ff861-b37a-4047-a6bf-cdd58527d405")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "C13")
 					(unit 1)
@@ -3960,7 +3960,7 @@
 			(uuid "b91a8ea4-300c-4a4b-97e3-b44f0ceb4270")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "#PWR040")
 					(unit 1)
@@ -4085,7 +4085,7 @@
 			(uuid "fc175411-381e-4bcd-9b05-82621f010c2c")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "C14")
 					(unit 1)
@@ -4163,7 +4163,7 @@
 			(uuid "512044c3-ab61-46bf-943e-10b681cf1928")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "#PWR043")
 					(unit 1)
@@ -4265,7 +4265,7 @@
 			(uuid "7861ef43-330d-47b8-a707-623a8fe43d93")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "L1")
 					(unit 1)
@@ -4400,7 +4400,7 @@
 			(uuid "a45354c3-6c48-43a6-b0c1-116673f27b27")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "D4")
 					(unit 1)
@@ -4522,7 +4522,7 @@
 			(uuid "355a4e51-6989-47ba-a668-3d9cb999c085")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "R29")
 					(unit 1)
@@ -4647,7 +4647,7 @@
 			(uuid "bf14a90b-2a60-48e8-9988-2d444174c099")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "C10")
 					(unit 1)
@@ -4768,7 +4768,7 @@
 			(uuid "afa8bb35-463a-4060-986d-77370d8a728f")
 		)
 		(instances
-			(project "carga-electronica"
+			(project "pi_battery_cycler"
 				(path "/049a6f2d-a013-427b-a38c-18f8fe81d5d7/09683215-5559-4ad3-8cb9-7e43b6e589ab"
 					(reference "C8")
 					(unit 1)
