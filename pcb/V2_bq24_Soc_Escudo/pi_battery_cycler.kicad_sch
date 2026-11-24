@@ -7,9 +7,9 @@
 	(title_block
 		(title "PI BATTERY CYCLER")
 		(date "2026-07-14")
-		(rev "2")
+		(rev "2.0")
 		(company "DETCLAB")
-		(comment 1 "14072026JCB")
+		(comment 1 "24112026JCB")
 		(comment 2 "Juanjo")
 		(comment 3 "Salva")
 	)
